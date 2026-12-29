@@ -1,7 +1,7 @@
 const $ = id => document.getElementById(id);
 const store = { get:k=>localStorage.getItem('vm_'+k)||'', set:(k,v)=>localStorage.setItem('vm_'+k,v) };
 let chat = JSON.parse(store.get('chat')||'[]'), selectedTools = new Set(), range = 7;
-const DEFAULT_BACKEND='https://script.google.com/macros/s/AKfycbwcugOR5ZdnLiHEDVIRv7HrILOe0my9vVwYzbk603Y4EphMDbZkJEB-e4HNX3Ovz988/exec';
+const DEFAULT_BACKEND='https://script.google.com/macros/s/AKfycbwASd6G5dpkUAPJE3XE4CkYnrbOJAU51Zft_m8b6A2vrGh5KUE6lJ7Y1M6HHM3GR4W2/exec';
 $('backendUrl').value = store.get('backend')||DEFAULT_BACKEND; $('appToken').value = store.get('token'); $('myUsername').value=store.get('username'); $('myProfile').value=store.get('profile'); $('mDate').value=new Date(Date.now()-new Date().getTimezoneOffset()*60000).toISOString().slice(0,10);
 function toast(s){$('toast').textContent=s;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),2600)}
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
