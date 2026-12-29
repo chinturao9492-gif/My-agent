@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ViralMind AI — Instagram Growth Agent</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <div class="brand"><div class="brand-mark">V</div><div><b>ViralMind AI</b><small>GROWTH AGENT · PHASE 1</small></div></div>
+  <div class="side-label">WORKSPACE</div>
+  <nav id="nav">
+    <button class="nav-item active" data-view="dashboard">◫ <span>Dashboard</span></button>
+    <button class="nav-item" data-view="full">★ <span>Full Analysis</span></button>
+    <button class="nav-item" data-view="profile">◎ <span>My Page Analyzer</span></button>
+    <button class="nav-item" data-view="reel">▣ <span>Reels Analyzer</span></button>
+    <button class="nav-item" data-view="competitor">♧ <span>Competitor Analyzer</span></button>
+    <button class="nav-item" data-view="research">⌕ <span>Trend Research</span></button>
+    <button class="nav-item" data-view="ideas">✳ <span>Content Ideas</span></button>
+    <button class="nav-item" data-view="script">✎ <span>Telugu Script Writer</span></button>
+    <button class="nav-item" data-view="editing">▶ <span>Editing Planner</span></button>
+    <button class="nav-item" data-view="metrics">▤ <span>Growth Tracker</span></button>
+    <button class="nav-item" data-view="settings">⚙ <span>Setup & Settings</span></button>
+  </nav>
+  <div class="sidebar-bottom"><span class="status-dot"></span> Instagram API not connected <small>Manual + public research mode</small></div>
+</aside>
+<main class="main">
+<header class="topbar"><div><div class="eyebrow">CREATOR WORKSPACE / @CREOVATE__5</div><h1 id="pageTitle">Dashboard</h1></div><div class="top-actions"><span class="phase-pill">NO INSTAGRAM API</span><button class="icon-btn" id="refreshBtn" title="Refresh">↻</button></div></header>
+<section id="view-dashboard" class="view active">
+  <div class="hero"><div><div class="eyebrow light">YOUR AI GROWTH PARTNER</div><h2>Build a page people<br><em>learn from.</em></h2><p>Research useful topics. Understand your content. Create better Telugu Reels. Track what works.</p><button class="primary" data-go="research">Start daily research <span>→</span></button></div><div class="hero-orb"><div class="orb-inner">VM<span>AI</span></div><i class="orbit o1"></i><i class="orbit o2"></i></div></div>
+  <div class="stat-grid"><div class="stat-card"><span>Content ideas saved</span><b id="countIdeas">—</b><small>From your research</small></div><div class="stat-card"><span>Scripts created</span><b id="countScripts">—</b><small>Ready to refine</small></div><div class="stat-card"><span>Daily reports</span><b id="countReports">—</b><small>Research history</small></div><div class="stat-card"><span>Insights snapshots</span><b id="countMetrics">—</b><small>Manual tracking</small></div></div>
+  <div class="section-head"><div><div class="eyebrow">QUICK ACCESS</div><h3>What do you want to work on?</h3></div></div>
+  <div class="quick-grid">
+    <button class="quick-card" data-go="profile"><b>◎</b><strong>Analyze my page</strong><span>Profile, bio, positioning and growth gaps</span><i>→</i></button>
+    <button class="quick-card" data-go="research"><b>⌕</b><strong>Find fresh topics</strong><span>Search recent learning and creator trends</span><i>→</i></button>
+    <button class="quick-card" data-go="ideas"><b>✳</b><strong>Generate content ideas</strong><span>Original ideas across learning categories</span><i>→</i></button>
+    <button class="quick-card" data-go="script"><b>✎</b><strong>Write a Telugu Reel</strong><span>Hook, voiceover, caption and hashtags</span><i>→</i></button>
+  </div>
+  <div class="notice"><b>Data honesty:</b> This version does not log in to Instagram or read private Insights. Add public links and observations, or enter Insights from screenshots/exports. Research results show their sources and limitations.</div>
+</section>
+
+<section id="view-full" class="view">
+  <div class="intro"><div class="eyebrow">ALL IN ONE</div><h2>Full Analysis</h2><p>Links గుర్తు కోసం మాత్రమే; app వాటిని ఓపెన్ చేయలేదు. Analysis మీ screenshots, మీరు రాసిన వివరాల మీద జరుగుతుంది.</p></div>
+  <div class="panel"><div class="form-grid"><label class="wide">నా profile link<input id="fMine" value="https://www.instagram.com/creovate__5/"></label><label class="wide">నచ్చిన profile links (లైన్‌కి ఒకటి)<textarea id="fOthers"></textarea></label><label class="wide">నా Reels (hook, views, watch time)<textarea id="fMyReels"></textarea></label><label class="wide">వాళ్ల Reels (hook, views)<textarea id="fOtherReels"></textarea></label><label class="wide">నా screenshots<input id="fMyShots" type="file" accept="image/*" multiple></label><label class="wide">వాళ్ల screenshots<input id="fOtherShots" type="file" accept="image/*" multiple></label><label class="wide">Trending search topic (English)<input id="fTopic" value="education technology"></label></div><button class="primary run" data-action="fullAnalysis">Full analysis <span>→</span></button></div><div class="result" id="fullResult"></div>
+  <div class="panel"><h3>Instagram API (connect అయ్యాక)</h3><label class="full-label">వేరే Creator usernames (గరిష్టంగా 5)<textarea id="igUsers"></textarea></label><button class="primary" data-action="igAnalysis">Instagram analysis <span>→</span></button></div><div class="result" id="igResult"></div>
+</section>
+
+<section id="view-profile" class="view">
+  <div class="intro"><div class="eyebrow">ACCOUNT DIAGNOSIS</div><h2>My Page Analyzer</h2><p>Enter the information you can see on your Creator profile. The AI will analyze only what you provide.</p></div>
+  <div class="panel"><div class="form-grid"><label>Instagram username<input id="pUsername" value="creovate__5"></label><label>Profile URL<input id="pUrl" value="https://www.instagram.com/creovate__5/"></label><label class="wide">Bio<textarea id="pBio" placeholder="Paste your current Instagram bio..."></textarea></label><label>Niche / page positioning<input id="pNiche" value="Useful learning and knowledge in Telugu"></label><label>Current followers (optional)<input id="pFollowers" placeholder="e.g. 1250"></label><label class="wide">Recent Reels (topic, views, likes, duration, hook)<textarea id="pReels" placeholder="Paste details of your last 5–10 Reels..."></textarea></label><label class="wide">Insights (from screenshot/export)<textarea id="pInsights" placeholder="Reach, watch time, average watch time, shares, saves, profile visits, follows..."></textarea></label><label class="wide">Growth goal<input id="pGoals" value="Improve reach, retention, saves, shares and follower growth"></label></div><button class="primary run" data-action="analyzeProfile">Analyze my page <span>→</span></button></div><div class="result" id="profileResult"></div>
+</section>
+
+<section id="view-reel" class="view">
+  <div class="intro"><div class="eyebrow">CONTENT PERFORMANCE</div><h2>Reels Analyzer</h2><p>Paste a Reel URL and add its transcript or observations. URL alone does not guarantee the Reel can be read.</p></div>
+  <div class="panel"><div class="form-grid"><label class="wide">Public Reel URL<input id="rUrl" placeholder="https://www.instagram.com/reel/..."></label><label>Topic<input id="rTopic" placeholder="What is this Reel about?"></label><label>Duration<input id="rDuration" placeholder="e.g. 32 seconds"></label><label class="wide">Hook / first 3 seconds<textarea id="rHook" placeholder="What appears or is spoken at the beginning?"></textarea></label><label class="wide">Transcript / summary<textarea id="rTranscript" placeholder="Paste the spoken content or summarize what happens..."></textarea></label><label>Views<input id="rViews" placeholder="Optional"></label><label>Likes<input id="rLikes" placeholder="Optional"></label><label>Comments<input id="rComments" placeholder="Optional"></label><label>Shares / saves<input id="rShares" placeholder="Optional"></label><label class="wide">Your observations<textarea id="rNotes" placeholder="Editing, visuals, audience comments, what you noticed..."></textarea></label></div><button class="primary run" data-action="analyzeReel">Analyze Reel <span>→</span></button></div><div class="result" id="reelResult"></div>
+</section>
+
+<section id="view-competitor" class="view">
+  <div class="intro"><div class="eyebrow">PUBLIC COMPETITOR RESEARCH</div><h2>Competitor Analyzer</h2><p>Study public positioning and examples. Do not enter passwords, OTPs, cookies or private account data.</p></div>
+  <div class="panel"><div class="form-grid"><label>Username<input id="cUsername" placeholder="@creator"></label><label>Public profile URL<input id="cUrl" placeholder="https://instagram.com/..."></label><label class="wide">Public bio / positioning<textarea id="cBio" placeholder="Paste visible public bio..."></textarea></label><label class="wide">Public Reel examples<textarea id="cReels" placeholder="Add Reel links, topics, visible views/likes, hooks, captions..."></textarea></label><label class="wide">Your observations<textarea id="cNotes" placeholder="What patterns have you noticed?"></textarea></label></div><button class="primary run" data-action="analyzeCompetitor">Analyze competitor <span>→</span></button></div><div class="result" id="competitorResult"></div>
+</section>
+
+<section id="view-research" class="view">
+  <div class="intro"><div class="eyebrow">FRESH INFORMATION</div><h2>Trend & Learning Research</h2><p>Search across education, AI, mobile skills, science, psychology, careers, finance education, business and everyday knowledge.</p></div>
+  <div class="panel"><div class="form-grid"><label class="wide">What should the agent research?<input id="researchQuery" placeholder="e.g. useful new Android features for students"></label><label>Category<select id="researchCategory"><option>All learning topics</option><option>AI & Technology</option><option>Education & Study Skills</option><option>English & Communication</option><option>Science & Space</option><option>Psychology & Human Behaviour</option><option>Finance Education</option><option>Career & Business</option><option>Mobile Apps & Editing</option><option>Life Skills & Productivity</option><option>Creator Trends</option></select></label></div><button class="primary run" data-action="research">Research this topic <span>→</span></button></div><div class="result" id="researchResult"></div>
+</section>
+
+<section id="view-ideas" class="view">
+  <div class="intro"><div class="eyebrow">ORIGINAL CONTENT</div><h2>Content Ideas</h2><p>Generate useful, save-worthy Reel ideas without copying other creators.</p></div>
+  <div class="panel"><div class="form-grid"><label class="wide">Topic emphasis<input id="ideaTopic" value="Useful learning topics across all categories"></label><label>Target audience<input id="ideaAudience" value="Telugu-speaking young people and everyday learners"></label><label>Number of ideas<select id="ideaCount"><option>5</option><option selected>10</option><option>15</option><option>20</option></select></label></div><button class="primary run" data-action="generateIdeas">Generate original ideas <span>→</span></button></div><div class="result" id="ideasResult"></div>
+</section>
+
+<section id="view-script" class="view">
+  <div class="intro"><div class="eyebrow">TELUGU CREATOR STUDIO</div><h2>Telugu Script Writer</h2><p>Ready-to-record voiceover with hook, explanation, CTA, on-screen text, caption and hashtags.</p></div>
+  <div class="panel"><div class="form-grid"><label class="wide">Reel topic<input id="scriptTopic" placeholder="Enter the topic you want to explain..."></label><label>Duration<select id="scriptDuration"><option>20–30 seconds</option><option selected>30–45 seconds</option><option>45–60 seconds</option><option>60–90 seconds</option></select></label><label>Tone<input id="scriptTone" value="Natural spoken Telugu, casual and clear"></label></div><button class="primary run" data-action="generateScript">Generate Telugu script <span>→</span></button></div><div class="result" id="scriptResult"></div>
+</section>
+
+<section id="view-editing" class="view">
+  <div class="intro"><div class="eyebrow">ANDROID-FIRST PRODUCTION</div><h2>Video Editing Planner</h2><p>Turn a topic into a practical mobile editing timeline with visuals, captions and sound cues.</p></div>
+  <div class="panel"><div class="form-grid"><label class="wide">Video topic<input id="editTopic" placeholder="What is the Reel about?"></label><label>Duration<select id="editDuration"><option>20–30 seconds</option><option selected>30–45 seconds</option><option>45–60 seconds</option><option>60–90 seconds</option></select></label></div><button class="primary run" data-action="editingPlan">Create editing plan <span>→</span></button></div><div class="result" id="editingResult"></div>
+</section>
+
+<section id="view-metrics" class="view">
+  <div class="intro"><div class="eyebrow">MEASURE WHAT WORKS</div><h2>Growth Tracker</h2><p>Manually enter Instagram Insights from your Creator dashboard. Keep snapshots consistent so trends become visible.</p></div>
+  <div class="panel"><div class="form-grid"><label>Date<input id="mDate" type="date"></label><label>Followers<input id="mFollowers" type="number" min="0"></label><label>Reach<input id="mReach" type="number" min="0"></label><label>Views<input id="mViews" type="number" min="0"></label><label>Likes<input id="mLikes" type="number" min="0"></label><label>Comments<input id="mComments" type="number" min="0"></label><label>Shares<input id="mShares" type="number" min="0"></label><label>Saves<input id="mSaves" type="number" min="0"></label><label>Profile visits<input id="mVisits" type="number" min="0"></label><label class="wide">Notes<textarea id="mNotes" placeholder="Date range, top Reel, watch time, follows from content..."></textarea></label></div><button class="primary run" data-action="saveMetrics">Save Insights snapshot <span>→</span></button></div><div class="result" id="metricsResult"></div>
+</section>
+
+<section id="view-settings" class="view">
+  <div class="intro"><div class="eyebrow">PROJECT CONFIGURATION</div><h2>Setup & Settings</h2><p>Connect your Apps Script backend. Your Gemini API key stays inside Apps Script Script Properties.</p></div>
+  <div class="panel"><label class="full-label">Google Apps Script Web App URL<input id="backendUrl" placeholder="https://script.google.com/macros/s/...../exec"></label><label class="full-label">App token (only if you set APP_TOKEN)<input id="appToken" type="password" autocomplete="off"></label><div class="button-row"><button class="primary" id="saveUrl">Save settings</button><button class="secondary" id="testBackend">Test connection</button></div><div id="connectionStatus" class="inline-status"></div></div>
+  <div class="panel"><h3>One-time backend setup</h3><ol class="steps"><li>Paste <code>Code.gs</code> into Apps Script and run <code>setupDatabase()</code>.</li><li>Project Settings → Script Properties: add <code>GEMINI_API_KEY</code>.</li><li>Optional: add <code>GEMINI_MODEL</code> and <code>APP_TOKEN</code> (your own password).</li><li>Run <code>testGemini()</code>.</li><li>Deploy → Manage deployments → New version. Execute as <b>Me</b>; access <b>Anyone</b>.</li><li>Click Test connection above.</li></ol><div class="notice warn">Do not paste your Gemini key into this website, GitHub, chat, or a public file. Set APP_TOKEN in Script Properties, because anyone with the URL can otherwise use the app.</div></div>
+  <div class="panel"><h3>Daily automation</h3><p>After setup, run <code>installDailyTrigger()</code> once in Apps Script to schedule a daily research report around 8 AM India time. Apps Script trigger time is approximate.</p></div>
+  <div class="panel"><h3>Phase 1 limitations</h3><ul class="limits"><li>No Instagram login, password, cookies or OTP collection.</li><li>No automatic access to private Creator Insights.</li><li>Public Reel URL is stored as a reference; the app does not guarantee it can fetch/watch the Reel.</li><li>Current research uses Google News RSS discovery. It is not a complete Instagram trend feed.</li><li>Competitor analysis depends on public details you supply and information the research feed can verify.</li></ul></div>
+</section>
+<footer>ViralMind AI · Phase 1 · Built without Instagram / Meta API</footer>
+</main></div>
+<div id="toast" class="toast"></div>
+<script src="app.js"></script>
+</body></html>
